@@ -10,6 +10,10 @@
 | [Equal Monopoly and backgammon displacements](results/parking-displacement-equality/README.md) | The schemes have the same occupied spots at each step. Their displacement multisets agree exactly when no spot filled by an overflow is preferred later. A scalar recurrence counts these lists. |
 | [The order-20 Frobenius group in a domination polynomial](results/frobenius-domination/README.md) | Blow up each vertex of a connected graph with domination root −4 into a 5-clique. The resulting graph has an irreducible factor whose five roots have splitting-field group $C_5\rtimes C_4$. |
 
+## Partial results
+
+- [No complete bipartite graph has a cyclic quintic domination factor](results/cyclic-quintic-bipartite/README.md): every $K_{a,b}$ has at most two distinct nonzero real domination roots, excluding a cyclic quintic factor for this family.
+
 The collection contains written proofs. The exact calculations for the two finite-graph and arithmetic applications and the polynomial certificates are linked from their result pages. The leading-constant proofs use the cited analytic-combinatorics theorem. The tree proof uses Lemma 8.1 of its source paper. Independent refereeing and Lean verification are outstanding.
 
 The research workflow follows the public [reference repository's instructions](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/AGENTS.md): locate the original statement, search for prior resolutions, check hypotheses and scope, save the proof and reproducible evidence together, and distinguish written, computational and formal verification. Literature searches are bounded. A proof here establishes its mathematical conclusion independently of any claim to priority.
