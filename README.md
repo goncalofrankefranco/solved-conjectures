@@ -13,7 +13,8 @@
 ## Partial results
 
 - [No complete bipartite graph has a cyclic quintic domination factor](results/cyclic-quintic-bipartite/README.md): every $K_{a,b}$ has at most two distinct nonzero real domination roots, excluding a cyclic quintic factor for this family.
+- [Order-ten census for cyclic quintic factors](results/cyclic-quintic-search/README.md): an exact census of all connected graphs on ten vertices finds no domination-polynomial quintic factor with Galois group $C_5$.
 
-The collection contains written proofs. The exact calculations for the two finite-graph and arithmetic applications and the polynomial certificates are linked from their result pages. The leading-constant proofs use the cited analytic-combinatorics theorem. The tree proof uses Lemma 8.1 of its source paper. Independent refereeing and Lean verification are outstanding.
+The collection contains written proofs. The exact calculations for the two finite-graph and arithmetic applications and the polynomial certificates are linked from their result pages. The leading-constant proofs use the cited analytic-combinatorics theorem. The tree proof uses Lemma 8.1 of its source paper. The [Lean verification table](lean/README.md) lists the exact scope checked by the kernel. Independent refereeing is outstanding.
 
 The research workflow follows the public [reference repository's instructions](https://github.com/1337isnot1337/solved-conjectures/blob/523f5e19c44cc03b583527c1ba16bd55fa7207d7/AGENTS.md): locate the original statement, search for prior resolutions, check hypotheses and scope, save the proof and reproducible evidence together, and distinguish written, computational and formal verification. Literature searches are bounded. A proof here establishes its mathematical conclusion independently of any claim to priority.
